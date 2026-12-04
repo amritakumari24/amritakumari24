@@ -32,13 +32,13 @@ Full Stack Developer and AI Engineer with hands-on experience in React.js, React
 
 **Backend**: Node.js, Express.js, Socket Io
 
-**Database**: MongoDB, PoatgresSQL
+**Database**: MongoDB
 
 **Tools**: Git, GitHub, VS Code, Chatgpt, Gemini, Antigravity, Postman
 
 **Cloud** : AWS(EC2, S3, CloudFront)
 
-**AI/ML** : LLMs, Fastapi, GenrativeAI
+**AI/ML** : LLMs, Fastapi, GenrativeAI, Flask
 
 <hr>
 

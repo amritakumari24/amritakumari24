@@ -44,7 +44,8 @@ Full Stack Developer and AI Engineer with hands-on experience in React.js, React
 
 **💼 EXPERIENCE**
 
- 4 Months exprience of Frontend Developer at SetuMesh
+ 4 Months exprience of Frontend Developer at SetuMesh 
+ 
 
 <hr>
 
@@ -55,4 +56,9 @@ Built a child-friendly AI chatbot using React, Vite, FastAPI, and the Groq API, 
 
 ### 🏥 Healthcare Appointment & Records Portal
 Built a responsive healthcare portal with appointment booking, patient routing, lazy loading, and optimized client-side data handling, using application state management to ensure consistent booking workflows.
+
+### 🚀 Job Portal (Ongoing Project)
+- Developing a web-based Job Portal to connect job seekers with potential employers.
+- Working on core features such as job listings, user authentication, and job application management.
+- **Currently in Progress:** Actively developing and improving features while exploring new functionalities.
 

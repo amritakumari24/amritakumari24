@@ -38,7 +38,7 @@ Full Stack Developer and AI Engineer with hands-on experience in React.js, React
 
 **Cloud** : AWS(EC2, S3, CloudFront)
 
-**AI/ML** : LLMs, Fastapi, GenrativeAI, Flask, Pandas, Skylearn
+**AI/ML** : LLMs, Fastapi, GenrativeAI, Flask, Pandas, Skylearn, Supervised learningalgos
 
 <hr>
 

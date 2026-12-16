@@ -28,7 +28,7 @@ Full Stack Developer and AI Engineer with hands-on experience in React.js, React
 
 **🛠️ TECHNICAL SKILLS**
 
-**Frontend**: HTML, CSS, JavaScript, React, React Native, Python, Expo , Bootstrap, Tailwind
+**Frontend**: HTML, CSS, JavaScript, React, React Native, Python, Expo , Bootstrap, Tailwind, Vibecoder
 
 **Backend**: Node.js, Express.js, Socket Io
 

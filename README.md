@@ -28,7 +28,7 @@ Full Stack Developer and AI Engineer with hands-on experience in React.js, React
 
 **🛠️ TECHNICAL SKILLS**
 
-**Frontend**: HTML, CSS, JavaScript, React, React Native, Python, Expo , Bootstrap, Tailwind, Vibecoder
+**Frontend**: HTML, CSS, JavaScript, React, React Native, Python, Expo , Tailwind, Vibecoder
 
 **Backend**: Node.js, Express.js, Socket Io
 
@@ -38,7 +38,7 @@ Full Stack Developer and AI Engineer with hands-on experience in React.js, React
 
 **Cloud** : AWS(EC2, S3, CloudFront)
 
-**AI/ML** : LLMs, Fastapi, GenrativeAI, Flask, Pandas, Skylearn, Supervised learningalgos
+**AI/ML** : LLMs, Fastapi, GenrativeAI, Flask, Pandas, Skylearn, Supervised learningalgos, numpy
 
 <hr>
 
